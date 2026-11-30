@@ -20,7 +20,6 @@ A beginner-friendly command-line ATM simulator built with Python. It mimics basi
 - Exception handling (`try` / `except`)
 - User input and formatted output
 
-## Getting Started
 
 ## Getting Started
 

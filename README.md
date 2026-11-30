@@ -9,6 +9,7 @@ A beginner-friendly command-line ATM simulator built with Python. It mimics basi
 - Deposit money (with input validation)
 - Withdraw money (blocks insufficient balance and invalid amounts)
 - View account details (name, balance, account type)
+- Change PIN (requires current PIN, 4-digit validation, and confirmation)
 - Handles invalid input without crashing
 
 ## Concepts Used
@@ -16,10 +17,9 @@ A beginner-friendly command-line ATM simulator built with Python. It mimics basi
 - Dictionaries
 - Loops (`for`, `while`)
 - Conditional statements
-- Functions
+- Functions and a `main()` entry point
 - Exception handling (`try` / `except`)
 - User input and formatted output
-
 
 ## Getting Started
 
@@ -30,6 +30,8 @@ git clone https://github.com/paradox0608/mini-ATM.git
 cd mini-ATM
 python atm.py
 ```
+
+On Mac/Linux, you may need `python3 atm.py` instead.
 
 ## Demo Credentials
 
@@ -48,7 +50,8 @@ Enter your pin: 1111
 2. Deposit Money
 3. Withdraw Money
 4. Account Details
-5. EXIT
+5. Change PIN
+6. EXIT
 Enter your choice: 1
 YOUR BALANCE IS 75000
 ```
@@ -58,7 +61,6 @@ YOUR BALANCE IS 75000
 - Save account data to a file or database
 - Support multiple accounts
 - Add transaction history
-- Add a PIN change option
 
 ## License
 

@@ -22,15 +22,14 @@ A beginner-friendly command-line ATM simulator built with Python. It mimics basi
 
 ## Getting Started
 
+## Getting Started
+
 **Requirements:** Python 3.6 or higher
 
 ```bash
-git init
-git add .
-git commit -m "Initial commit: Mini ATM"
-git branch -M main
-git remote add origin https://github.com/paradox0608/mini-ATM.git
-git push -u origin main
+git clone https://github.com/paradox0608/mini-ATM.git
+cd mini-ATM
+python atm.py
 ```
 
 ## Demo Credentials
